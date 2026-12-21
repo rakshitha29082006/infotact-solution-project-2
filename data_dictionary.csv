@@ -1,0 +1,18 @@
+table,column,description
+all,developer_id,Anonymous developer ID; join key across tables
+developers,role,"Backend, Frontend, Full Stack, DevOps or Data"
+developers,experience_years,Years of experience
+developers,team,"Alpha, Beta or Gamma"
+ide_activity,timestamp,Start time of the activity event
+ide_activity,event_type,"edit, debug, file_open, command, search, read or message"
+ide_activity,file_name,File in use; blank outside the IDE 
+ide_activity,app,"IDE, Terminal, Browser, Docs or Chat"
+interruptions,timestamp,Start time of the interruption
+interruptions,source,"Chat, Email or Meeting"
+interruptions,duration_min,Length in minutes
+commits_builds,timestamp,Commit time
+commits_builds,lines_changed,Lines changed in the commit
+commits_builds,build_result,pass or fail
+self_reports,date,Working day
+self_reports,focus_score,"Self-rated focus, 1 (low) to 5 (high)"
+self_reports,mental_effort,"Self-rated mental effort, 1 (low) to 5 (high)"
